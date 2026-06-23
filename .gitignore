@@ -1,0 +1,12 @@
+# Credentials and sensitive settings
+.env
+
+# Generated workshop artifacts
+template.pdf
+generated_certificates/
+temp_layer.pdf
+temp_alignment_layer.pdf
+test_certificate_output.pdf
+
+# Real registration databases
+registrations.xlsx
